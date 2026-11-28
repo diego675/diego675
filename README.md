@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/banner-japan.svg" alt="Diego Fernando, AI Builder and Future Software Developer" width="100%"/>
+  <img src="assets/banner-sakura.svg" alt="Cherry blossoms falling in front of a red moon" width="100%"/>
 </p>
-
-<h1 align="center">Diego Fernando</h1>
 
 <h3 align="center">💭 “My dream is to work and think big.”</h3>
 
@@ -14,7 +12,7 @@
 
 ## 🚀 About Me
 
-I'm **Diego**, I live in **Colombia** 🇨🇴, and I build things with **AI**.
+I live in **Colombia** 🇨🇴 and I build things with **AI**.
 I like to test my ideas, find what breaks and keep fixing it until it works.
 
 - 🌱 **Learning:** HTML, CSS and JavaScript
