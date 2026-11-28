@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Diego Fernando, AI Builder and Future Software Developer">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.jp{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif CJK JP',serif}
+.fall{animation:fall linear infinite}
+@keyframes fall{0%{transform:translate(0,-30px) rotate(0)}100%{transform:translate(-160px,390px) rotate(420deg)}}
+.rays{animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sun{animation:pulse 4s ease-in-out infinite alternate}
+@keyframes pulse{from{opacity:.35}to{opacity:.9}}
+.g1,.g2{opacity:0;animation:gl 4s steps(1) infinite}
+.g2{animation-name:gl2}
+@keyframes gl{0%,100%{opacity:0}90%{opacity:.9;transform:translate(-7px,2px)}93%{opacity:.7;transform:translate(5px,-1px)}96%{opacity:0}}
+@keyframes gl2{0%,100%{opacity:0}90%{opacity:.9;transform:translate(7px,-2px)}93%{opacity:.7;transform:translate(-5px,1px)}96%{opacity:0}}
+.line{stroke-dasharray:420;animation:draw 4s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:420}35%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-420}}
+.w1{animation:wave 5s linear infinite}
+.w2{animation:wave 3.5s linear infinite reverse}
+@keyframes wave{to{transform:translateX(120px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="h"><stop offset=".45" stop-color="#e11d48" stop-opacity=".8"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b3b"/><stop offset="1" stop-color="#8f0620"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="360" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="360" fill="#050505"/>
+<g transform="translate(780 165)"><g class="rays" fill="#e11d48" opacity=".09"><path d="M0 0L-22 -520L22 -520Z" transform="rotate(0)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(24)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(48)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(72)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(96)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(120)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(144)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(168)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(192)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(216)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(240)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(264)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(288)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(312)"/><path d="M0 0L-22 -520L22 -520Z" transform="rotate(336)"/></g>
+<circle class="sun" r="180" fill="url(#h)"/><circle r="105" fill="url(#s)"/></g>
+<path d="M520 360L720 218L748 232L778 205L806 230L836 215L1040 360Z" fill="#0d0d0f" stroke="#3f3f46"/>
+<path d="M720 218L748 232L778 205L806 230L836 215L778 177Z" fill="#e4e4e7"/>
+<g fill="#050505" stroke="#ff3b3b" stroke-width="1.5">
+<path d="M860 360V252H874V360ZM944 360V252H958V360Z"/>
+<path d="M836 232Q909 248 982 232L977 247Q909 261 841 247Z"/>
+<path d="M849 267H969V277H849Z"/>
+</g>
+<path class="w1" d="M-120 322 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0" fill="none" stroke="#e11d48" stroke-width="2" opacity="0.35"/><path class="w2" d="M-120 338 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0 q30 -16 60 0 t60 0" fill="none" stroke="#e11d48" stroke-width="2" opacity="0.6"/>
+<g class="jp" fill="#f4f4f5" font-size="30" text-anchor="middle">
+<text x="45" y="75">夢</text><text x="45" y="112">を</text><text x="45" y="149">大</text><text x="45" y="186">き</text><text x="45" y="223">く</text>
+</g>
+<rect x="28" y="244" width="34" height="34" rx="3" fill="#e11d48"/>
+<text class="jp" x="45" y="269" font-size="22" fill="#fff" text-anchor="middle">創</text>
+<text class="jp" x="105" y="92" font-size="24" letter-spacing="10" fill="#ff3b3b">ディエゴ</text>
+<g font-size="66" font-weight="900" letter-spacing="1">
+<g transform="translate(102 160)"><text class="g1" fill="#ff003c">DIEGO</text><text class="g2" fill="#00e5ff">DIEGO</text><text fill="#fff">DIEGO</text></g>
+<g transform="translate(102 228)"><text class="g1" fill="#ff003c">FERNANDO</text><text class="g2" fill="#00e5ff">FERNANDO</text><text fill="#fff">FERNANDO</text></g>
+</g>
+<path class="line" d="M105 250H525" stroke="#e11d48" stroke-width="5" stroke-linecap="round" fill="none"/>
+<text x="105" y="287" font-size="21" font-weight="600" fill="#e4e4e7">AI Builder  •  Future Software Developer</text>
+<g transform="translate(663 0)"><g class="fall" style="animation-duration:11.7s;animation-delay:-4.7s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.63)" fill="#ff5c8a"/></g></g><g transform="translate(192 0)"><g class="fall" style="animation-duration:8.2s;animation-delay:-0.7s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.96)" fill="#ff8fab"/></g></g><g transform="translate(176 0)"><g class="fall" style="animation-duration:8.6s;animation-delay:-0.8s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.66)" fill="#ffb3c6"/></g></g><g transform="translate(121 0)"><g class="fall" style="animation-duration:11.0s;animation-delay:-1.5s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.76)" fill="#ff5c8a"/></g></g><g transform="translate(126 0)"><g class="fall" style="animation-duration:9.5s;animation-delay:-4.8s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.28)" fill="#ff8fab"/></g></g><g transform="translate(272 0)"><g class="fall" style="animation-duration:7.7s;animation-delay:-1.7s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.68)" fill="#ffb3c6"/></g></g><g transform="translate(370 0)"><g class="fall" style="animation-duration:6.6s;animation-delay:-6.9s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.73)" fill="#ff8fab"/></g></g><g transform="translate(128 0)"><g class="fall" style="animation-duration:9.4s;animation-delay:-7.4s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.95)" fill="#ff5c8a"/></g></g><g transform="translate(875 0)"><g class="fall" style="animation-duration:10.7s;animation-delay:-5.6s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.25)" fill="#ffb3c6"/></g></g><g transform="translate(613 0)"><g class="fall" style="animation-duration:7.5s;animation-delay:-2.2s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.15)" fill="#ff8fab"/></g></g><g transform="translate(614 0)"><g class="fall" style="animation-duration:9.2s;animation-delay:-10.5s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.11)" fill="#ffb3c6"/></g></g><g transform="translate(149 0)"><g class="fall" style="animation-duration:6.7s;animation-delay:-5.0s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.13)" fill="#ff8fab"/></g></g><g transform="translate(1001 0)"><g class="fall" style="animation-duration:8.5s;animation-delay:-11.5s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.65)" fill="#ff5c8a"/></g></g><g transform="translate(642 0)"><g class="fall" style="animation-duration:8.0s;animation-delay:-4.2s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.95)" fill="#ffb3c6"/></g></g><g transform="translate(140 0)"><g class="fall" style="animation-duration:11.0s;animation-delay:-11.3s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.93)" fill="#ff5c8a"/></g></g><g transform="translate(133 0)"><g class="fall" style="animation-duration:6.4s;animation-delay:-8.4s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.05)" fill="#ff5c8a"/></g></g><g transform="translate(912 0)"><g class="fall" style="animation-duration:7.7s;animation-delay:-4.6s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.07)" fill="#ff8fab"/></g></g><g transform="translate(945 0)"><g class="fall" style="animation-duration:8.1s;animation-delay:-7.3s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.95)" fill="#ff8fab"/></g></g><g transform="translate(588 0)"><g class="fall" style="animation-duration:6.8s;animation-delay:-3.0s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.87)" fill="#ffb3c6"/></g></g><g transform="translate(165 0)"><g class="fall" style="animation-duration:7.0s;animation-delay:-4.8s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.79)" fill="#ff8fab"/></g></g><g transform="translate(881 0)"><g class="fall" style="animation-duration:11.2s;animation-delay:-3.3s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.89)" fill="#ffb3c6"/></g></g><g transform="translate(779 0)"><g class="fall" style="animation-duration:11.7s;animation-delay:-1.8s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.72)" fill="#ff8fab"/></g></g><g transform="translate(477 0)"><g class="fall" style="animation-duration:6.1s;animation-delay:-10.0s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.73)" fill="#ffb3c6"/></g></g><g transform="translate(8 0)"><g class="fall" style="animation-duration:6.9s;animation-delay:-6.4s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.03)" fill="#ffb3c6"/></g></g><g transform="translate(257 0)"><g class="fall" style="animation-duration:10.1s;animation-delay:-6.2s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.03)" fill="#ff5c8a"/></g></g><g transform="translate(110 0)"><g class="fall" style="animation-duration:8.7s;animation-delay:-10.5s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(1.27)" fill="#ff5c8a"/></g></g><g transform="translate(803 0)"><g class="fall" style="animation-duration:8.4s;animation-delay:-4.7s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.94)" fill="#ffb3c6"/></g></g><g transform="translate(127 0)"><g class="fall" style="animation-duration:7.1s;animation-delay:-11.8s"><path d="M0 -7C5 -9 9 -2 0 8C-9 -2 -5 -9 0 -7Z" transform="scale(0.91)" fill="#ff8fab"/></g></g>
+</g>
+</svg>

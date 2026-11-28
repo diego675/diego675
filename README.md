@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Diego Fernando, AI Builder and Future Software Developer" width="100%"/>
+  <img src="assets/banner-japan.svg" alt="Diego Fernando, AI Builder and Future Software Developer" width="100%"/>
 </p>
 
 <h3 align="center">💭 “My dream is to work and think big.”</h3>
