@@ -2,6 +2,8 @@
   <img src="assets/banner-japan.svg" alt="Diego Fernando, AI Builder and Future Software Developer" width="100%"/>
 </p>
 
+<h1 align="center">Diego Fernando</h1>
+
 <h3 align="center">💭 “My dream is to work and think big.”</h3>
 
 <p align="center">
