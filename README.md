@@ -25,6 +25,13 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>✨ <a href="https://github.com/diego675/baiwix">BAIWIX</a></h3>
+      An AI assistant in a single chat, powered by <b>Qwen</b> and designed for <b>Hugging Face</b>: web search, images, code, files and audio. Built with the help of Claude (experimental).<br/><br/>
+      <a href="https://github.com/diego675/baiwix"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧠 Baui</h3>
       My own AI assistant, created by me and running with <b>Ollama</b>.
@@ -62,7 +69,8 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 ## 🗺️ My Roadmap
 
 - [x] Create my GitHub profile
-- [ ] Publish my first project: **Baui**
+- [x] Publish my first project: [**BAIWIX**](https://github.com/diego675/baiwix)
+- [ ] Publish **Baui**
 - [ ] Strengthen my HTML, CSS and JavaScript skills
 - [ ] Land my first job in tech
 - [ ] Work at **Anthropic**
