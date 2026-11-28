@@ -1,23 +1,56 @@
-<h1 align="center">Hi 👋 I'm Diego Fernando</h1>
-<h3 align="center">AI Builder & Future Software Developer | Colombia 🇨🇴</h3>
+<p align="center">
+  <img src="assets/banner.svg" alt="Diego Fernando, AI Builder and Future Software Developer" width="100%"/>
+</p>
+
+<h3 align="center">💭 “My dream is to work and think big.”</h3>
 
 <p align="center">
-  <i>“My dream is to work and think big”</i>
+  <b>🎯 My future job: working at Anthropic</b>
 </p>
 
 ---
 
-### 🚀 About Me
-- 🤖 I build things with **AI**: my own AI assistant, Discord bots, web pages and 3D projects
-- 🧪 I like testing, finding errors and fixing them until it works
-- 🌱 Currently learning: **HTML, CSS, JavaScript**
-- 🎓 Studying: **Logistics Process Coordination** (SENA, in progress)
-- 🗣️ Languages: Spanish (native) · English (learning, I use a translator when needed)
-- 🎯 **Goal**: Land my first job in tech
-- 📍 Based in: **Jamundí, Valle del Cauca, Colombia**
+## 🚀 About Me
 
-### 💻 Tech Stack
-<p>
+I'm **Diego**, I live in **Colombia** 🇨🇴, and I build things with **AI**.
+I like to test my ideas, find what breaks and keep fixing it until it works.
+
+- 🌱 **Learning:** HTML, CSS and JavaScript
+- 🎓 **Studying:** Logistics Process Coordination at SENA (in progress)
+- 🗣️ **Languages:** Spanish (native) and English (learning)
+- 💼 **Next step:** landing my first job in tech
+- 🏆 **Big goal:** joining the team at Anthropic
+
+## 🛠️ What I Build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Baui</h3>
+      My own AI assistant, created by me and running with <b>Ollama</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Discord Bots</h3>
+      Bots made for Discord servers.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Web Pages</h3>
+      Pages and tools built with AI assistance.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧊 3D Projects</h3>
+      Experiments and creations in 3D.
+    </td>
+  </tr>
+</table>
+
+> 💡 I build all my projects **with the help of AI tools**. I plan, test and improve them myself.
+
+## 💻 Tech Stack
+
+<p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -26,18 +59,16 @@
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-### 🛠️ What I Build
-| Project type | Description |
-|---|---|
-| 🧠 **Baui** | My own AI assistant, created by me and running with **Ollama** |
-| 🤖 **Discord bots** | Bots for Discord servers |
-| 🌐 **Web pages** | Pages and tools made with AI assistance |
-| 🧊 **3D projects** | 3D experiments and creations |
+## 🗺️ My Roadmap
 
-> All my projects are built **with the help of AI tools**. I plan, test and improve them myself.
-
-### 📈 Building My Portfolio
-I'm uploading my projects here one by one. Repositories coming soon.
+- [x] Create my GitHub profile
+- [ ] Publish my first project: **Baui**
+- [ ] Strengthen my HTML, CSS and JavaScript skills
+- [ ] Land my first job in tech
+- [ ] Work at **Anthropic**
 
 ---
-<p align="center">⭐ Thanks for visiting my profile ⭐</p>
+
+<p align="center">
+  <b>⭐ Thanks for visiting. My portfolio is growing, so come back soon! ⭐</b>
+</p>
