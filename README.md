@@ -29,7 +29,7 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
       <h3>💪 <a href="https://github.com/diego675/vitalia">VITALIA</a></h3>
       <a href="https://github.com/diego675/vitalia"><img src="https://raw.githubusercontent.com/diego675/vitalia/main/assets/mockup.png" alt="VITALIA on a laptop and a phone" width="100%"/></a><br/>
       <b>Train. Eat well. Live better.</b> A web app that brings workouts, meals, hydration and progress together, with streaks and medals.<br/><br/>
-      <a href="https://github.com/diego675/vitalia"><b>View repository →</b></a>
+      <a href="https://diego675.github.io/vitalia/"><b>▶ Try the app</b></a> &nbsp;•&nbsp; <a href="https://github.com/diego675/vitalia"><b>View repository →</b></a>
     </td>
   </tr>
   <tr>
