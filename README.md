@@ -26,6 +26,14 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h3>💪 <a href="https://github.com/diego675/vitalia">VITALIA</a></h3>
+      <a href="https://github.com/diego675/vitalia"><img src="https://raw.githubusercontent.com/diego675/vitalia/main/assets/mockup.png" alt="VITALIA on a laptop and a phone" width="100%"/></a><br/>
+      <b>Train. Eat well. Live better.</b> A web app that brings workouts, meals, hydration and progress together, with streaks and medals.<br/><br/>
+      <a href="https://github.com/diego675/vitalia"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>✨ <a href="https://github.com/diego675/baiwix">BAIWIX</a></h3>
       An AI assistant in a single chat, powered by <b>Qwen</b> and designed for <b>Hugging Face</b>: web search, images, code, files and audio. Built with the help of Claude (experimental).<br/><br/>
       <a href="https://github.com/diego675/baiwix"><b>View repository →</b></a>
@@ -70,6 +78,7 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 
 - [x] Create my GitHub profile
 - [x] Publish my first project: [**BAIWIX**](https://github.com/diego675/baiwix)
+- [x] Publish [**VITALIA**](https://github.com/diego675/vitalia)
 - [ ] Publish **Baui**
 - [ ] Strengthen my HTML, CSS and JavaScript skills
 - [ ] Land my first job in tech
