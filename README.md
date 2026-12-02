@@ -26,6 +26,14 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h3>🐾 <a href="https://github.com/diego675/patitas-a-casa">Patitas a casa</a></h3>
+      <a href="https://github.com/diego675/patitas-a-casa"><img src="https://raw.githubusercontent.com/diego675/patitas-a-casa/main/docs/carrusel-1.png" alt="Patitas a casa dog adoption website" width="50%"/></a><br/>
+      A responsible dog adoption website: catalog with filters, compatibility quiz, adoption requests, donations and an admin panel. No frameworks, in a single file.<br/><br/>
+      <a href="https://diego675.github.io/patitas-a-casa/"><b>▶ Try the site</b></a> &nbsp;•&nbsp; <a href="https://github.com/diego675/patitas-a-casa"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>💪 <a href="https://github.com/diego675/vitalia">VITALIA</a></h3>
       <a href="https://github.com/diego675/vitalia"><img src="https://raw.githubusercontent.com/diego675/vitalia/main/assets/mockup.png" alt="VITALIA on a laptop and a phone" width="100%"/></a><br/>
       <b>Train. Eat well. Live better.</b> A web app that brings workouts, meals, hydration and progress together, with streaks and medals.<br/><br/>
@@ -79,6 +87,7 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 - [x] Create my GitHub profile
 - [x] Publish my first project: [**BAIWIX**](https://github.com/diego675/baiwix)
 - [x] Publish [**VITALIA**](https://github.com/diego675/vitalia)
+- [x] Publish [**Patitas a casa**](https://github.com/diego675/patitas-a-casa)
 - [ ] Publish **Baui**
 - [ ] Strengthen my HTML, CSS and JavaScript skills
 - [ ] Land my first job in tech
