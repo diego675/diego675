@@ -2,24 +2,23 @@
   <img src="assets/banner-sakura.svg" alt="Cherry blossoms falling in front of a red moon" width="100%"/>
 </p>
 
-<h3 align="center">💭 “My dream is to work and think big.”</h3>
+<h3 align="center">AI-assisted web creator from Colombia 🇨🇴</h3>
 
 <p align="center">
-  <b>🎯 My future job: working at Anthropic</b>
+  <b>I plan, build and improve web projects with AI tools</b>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I live in **Colombia** 🇨🇴 and I build things with **AI**.
-I like to test my ideas, find what breaks and keep fixing it until it works.
+I create websites and web apps with the help of **AI**.
+I test my ideas, find what breaks and keep improving them. My long-term goal is to join the team at **Anthropic**.
 
 - 🌱 **Learning:** HTML, CSS and JavaScript
 - 🎓 **Studying:** Logistics Process Coordination at SENA (in progress)
 - 🗣️ **Languages:** Spanish (native) and English (learning)
 - 💼 **Next step:** landing my first job in tech
-- 🏆 **Big goal:** joining the team at Anthropic
 
 ## 🛠️ What I Build
 
@@ -45,6 +44,12 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
       <h3>✨ <a href="https://github.com/diego675/baiwix">BAIWIX</a></h3>
       An AI assistant in a single chat, powered by <b>Qwen</b> and designed for <b>Hugging Face</b>: web search, images, code, files and audio. Built with the help of Claude (experimental).<br/><br/>
       <a href="https://github.com/diego675/baiwix"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🌙 Lunar <sub>(in progress)</sub></h3>
+      A web browser that I am building with the help of AI.
     </td>
   </tr>
   <tr>
