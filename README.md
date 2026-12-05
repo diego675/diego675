@@ -2,24 +2,23 @@
   <img src="assets/banner-sakura.svg" alt="Cherry blossoms falling in front of a red moon" width="100%"/>
 </p>
 
-<h3 align="center">💭 “My dream is to work and think big.”</h3>
+<h3 align="center">AI-assisted web creator from Colombia 🇨🇴</h3>
 
 <p align="center">
-  <b>🎯 My future job: working at Anthropic</b>
+  <b>I plan, build and improve web projects with AI tools</b>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I live in **Colombia** 🇨🇴 and I build things with **AI**.
-I like to test my ideas, find what breaks and keep fixing it until it works.
+I create websites and web apps with the help of **AI**.
+I test my ideas, find what breaks and keep improving them. My long-term goal is to join the team at **Anthropic**.
 
 - 🌱 **Learning:** HTML, CSS and JavaScript
 - 🎓 **Studying:** Logistics Process Coordination at SENA (in progress)
 - 🗣️ **Languages:** Spanish (native) and English (learning)
 - 💼 **Next step:** landing my first job in tech
-- 🏆 **Big goal:** joining the team at Anthropic
 
 ## 🛠️ What I Build
 
@@ -69,7 +68,7 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
   </tr>
 </table>
 
-> 💡 I build all my projects **with the help of AI tools**. I plan, test and improve them myself.
+> 💡 All my projects are built **with the help of AI tools**. I handle the planning, testing and improvements.
 
 ## 💻 Tech Stack
 
@@ -96,5 +95,5 @@ I like to test my ideas, find what breaks and keep fixing it until it works.
 ---
 
 <p align="center">
-  <b>⭐ Thanks for visiting. My portfolio is growing, so come back soon! ⭐</b>
+  <b>⭐ Thank you for visiting my profile. More projects are on the way. ⭐</b>
 </p>
