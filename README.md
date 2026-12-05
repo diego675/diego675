@@ -16,7 +16,6 @@ I create websites and web apps with the help of **AI**.
 I test my ideas, find what breaks and keep improving them. My long-term goal is to join the team at **Anthropic**.
 
 - 🌱 **Learning:** HTML, CSS and JavaScript
-- 🎓 **Studying:** Logistics Process Coordination at SENA (in progress)
 - 🗣️ **Languages:** Spanish (native) and English (learning)
 - 💼 **Next step:** landing my first job in tech
 
