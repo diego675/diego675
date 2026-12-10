@@ -24,6 +24,14 @@ I test my ideas, find what breaks and keep improving them. My long-term goal is 
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h3>☕ <a href="https://github.com/diego675/brumaf">Brumaf</a></h3>
+      <a href="https://github.com/diego675/brumaf"><img src="https://raw.githubusercontent.com/diego675/brumaf/main/docs/screenshots/01-portada.png" alt="Brumaf cafe website" width="60%"/></a><br/>
+      A cafe web app with orders, reservations, a loyalty stamp card and a team dashboard. Built with React, TanStack Start, TypeScript, Tailwind and Supabase.<br/><br/>
+      <a href="https://github.com/diego675/brumaf"><b>View repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🐾 <a href="https://github.com/diego675/patitas-a-casa">Patitas a casa</a></h3>
       <a href="https://github.com/diego675/patitas-a-casa"><img src="https://raw.githubusercontent.com/diego675/patitas-a-casa/main/docs/carrusel-1.png" alt="Patitas a casa dog adoption website" width="50%"/></a><br/>
       A responsible dog adoption website: catalog with filters, compatibility quiz, adoption requests, donations and an admin panel. No frameworks, in a single file.<br/><br/>
@@ -86,6 +94,7 @@ I test my ideas, find what breaks and keep improving them. My long-term goal is 
 - [x] Publish my first project: [**BAIWIX**](https://github.com/diego675/baiwix)
 - [x] Publish [**VITALIA**](https://github.com/diego675/vitalia)
 - [x] Publish [**Patitas a casa**](https://github.com/diego675/patitas-a-casa)
+- [x] Publish [**Brumaf**](https://github.com/diego675/brumaf)
 - [ ] Publish **Baui**
 - [ ] Strengthen my HTML, CSS and JavaScript skills
 - [ ] Land my first job in tech
